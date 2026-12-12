@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240" role="img">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#070D1A"/>
+    </linearGradient>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#087CFF"/>
+    </linearGradient>
+    <linearGradient id="bluePurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#132038" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#101A2D" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#087CFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#087CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D3557" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#00E5FF" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+
+  <rect width="1000" height="240" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1000" height="240" rx="14" fill="url(#gridPattern)"/>
+  <circle cx="500" cy="120" r="170" fill="url(#glowPurple)"/>
+
+  <text x="500" y="46" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#FFFFFF">BUILD THE FUTURE OF NEXORA TOGETHER</text>
+  <text x="500" y="72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#B8C4D6">Open collaboration for engineers, UI/UX designers, security researchers, and documentation authors</text>
+
+  <g transform="translate(75, 102)" font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect width="195" height="92" rx="10" fill="url(#cardGrad)" stroke="#00E5FF" stroke-width="1.2"/>
+    <text x="97.5" y="38" font-size="13.5" font-weight="700" fill="#00E5FF">CODE &amp; PRs</text>
+    <text x="97.5" y="62" font-size="11.5" fill="#B8C4D6">Clean, modular features</text>
+
+    <rect x="218" width="195" height="92" rx="10" fill="url(#cardGrad)" stroke="#087CFF" stroke-width="1.2"/>
+    <text x="315.5" y="38" font-size="13.5" font-weight="700" fill="#087CFF">BUG REPORTS</text>
+    <text x="315.5" y="62" font-size="11.5" fill="#B8C4D6">Reproducible issue logs</text>
+
+    <rect x="436" width="195" height="92" rx="10" fill="url(#cardGrad)" stroke="#8B5CF6" stroke-width="1.2"/>
+    <text x="533.5" y="38" font-size="13.5" font-weight="700" fill="#8B5CF6">DESIGN &amp; DOCS</text>
+    <text x="533.5" y="62" font-size="11.5" fill="#B8C4D6">UI polish &amp; guides</text>
+
+    <rect x="654" width="195" height="92" rx="10" fill="url(#cardGrad)" stroke="#00E5FF" stroke-width="1.2"/>
+    <text x="751.5" y="38" font-size="13.5" font-weight="700" fill="#FFFFFF">SECURITY</text>
+    <text x="751.5" y="62" font-size="11.5" fill="#B8C4D6">Responsible disclosure</text>
+  </g>
+  <rect x="1" y="1" width="998" height="238" rx="13" fill="none" stroke="#1D3557" stroke-width="1.2"/>
+
+</svg>

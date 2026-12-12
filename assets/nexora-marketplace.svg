@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img">
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050810"/>
+      <stop offset="55%" stop-color="#0A1020"/>
+      <stop offset="100%" stop-color="#070D1A"/>
+    </linearGradient>
+    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#087CFF"/>
+    </linearGradient>
+    <linearGradient id="bluePurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#087CFF"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#132038" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#101A2D" stop-opacity="0.88"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#087CFF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#087CFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1D3557" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+    <pattern id="dotPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#00E5FF" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+
+  <rect width="1000" height="320" rx="14" fill="url(#bgGrad)"/>
+  <rect width="1000" height="320" rx="14" fill="url(#gridPattern)"/>
+  <circle cx="500" cy="160" r="210" fill="url(#glowCyan)"/>
+
+  <rect x="40" y="28" width="920" height="264" rx="12" fill="#0A1020" stroke="#1D3557" stroke-width="1.5"/>
+  <rect x="40" y="28" width="920" height="38" rx="12" fill="#101A2D"/>
+  <circle cx="66" cy="47" r="5" fill="#FF5F56"/>
+  <circle cx="84" cy="47" r="5" fill="#FFBD2E"/>
+  <circle cx="102" cy="47" r="5" fill="#27C93F"/>
+  <rect x="220" y="37" width="460" height="20" rx="10" fill="#050810" stroke="#1D3557"/>
+  <text x="450" y="51" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">nexora.marketplace / explore / featured</text>
+
+  <rect x="56" y="80" width="170" height="196" rx="8" fill="#101A2D" stroke="#1D3557"/>
+  <text x="72" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#00E5FF">CATEGORIES</text>
+  <rect x="70" y="118" width="142" height="22" rx="5" fill="#087CFF" fill-opacity="0.25" stroke="#087CFF" stroke-width="0.8"/>
+  <text x="82" y="133" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#FFFFFF">AI &amp; Automation</text>
+  <text x="82" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">Productivity</text>
+  <text x="82" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">Security &amp; Privacy</text>
+  <text x="82" y="210" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">Developer Tools</text>
+  <text x="82" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">Graphics &amp; Design</text>
+  <text x="82" y="260" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#B8C4D6">Games &amp; Utilities</text>
+
+  <g transform="translate(246, 80)">
+    <rect width="218" height="92" rx="8" fill="#101A2D" stroke="#087CFF" stroke-width="1"/>
+    <rect x="14" y="16" width="40" height="40" rx="8" fill="url(#cyanBlue)"/>
+    <text x="66" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">CoreFlow AI</text>
+    <text x="66" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#B8C4D6">Productivity • Win / Mac</text>
+    <rect x="14" y="66" width="64" height="16" rx="4" fill="#087CFF"/>
+    <text x="46" y="77.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">GET APP</text>
+  </g>
+  <g transform="translate(480, 80)">
+    <rect width="218" height="92" rx="8" fill="#101A2D" stroke="#00E5FF" stroke-width="1"/>
+    <rect x="14" y="16" width="40" height="40" rx="8" fill="url(#bluePurple)"/>
+    <text x="66" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">VaultShield Pro</text>
+    <text x="66" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#B8C4D6">Security • Linux / Win</text>
+    <rect x="14" y="66" width="64" height="16" rx="4" fill="#00E5FF"/>
+    <text x="46" y="77.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#050810">VERIFIED</text>
+  </g>
+  <g transform="translate(714, 80)">
+    <rect width="230" height="92" rx="8" fill="#101A2D" stroke="#8B5CF6" stroke-width="1"/>
+    <rect x="14" y="16" width="40" height="40" rx="8" fill="#8B5CF6"/>
+    <text x="66" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">PixelForge Studio</text>
+    <text x="66" y="50" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#B8C4D6">Design • macOS / Win</text>
+    <rect x="14" y="66" width="64" height="16" rx="4" fill="#8B5CF6"/>
+    <text x="46" y="77.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF">EXPLORE</text>
+  </g>
+
+  <g transform="translate(246, 188)">
+    <rect width="698" height="88" rx="8" fill="#101A2D" stroke="#1D3557"/>
+    <text x="20" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#00E5FF">UNIFIED MARKETPLACE EXPERIENCE</text>
+    <text x="20" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4D6">Smart filtering • Cross-OS compatibility checks • Instant license keys • Verified SHA-256 downloads</text>
+    <rect x="20" y="68" width="658" height="4" rx="2" fill="#050810"/>
+    <rect x="20" y="68" width="220" height="4" rx="2" fill="url(#neonGrad)">
+      <animate attributeName="width" values="140;540;140" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+</svg>
