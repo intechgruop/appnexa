@@ -1,0 +1,33 @@
+[Unit]
+Description=AppNexa Payment Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# adjust the user + paths to your server
+User=appnexa
+Group=appnexa
+WorkingDirectory=/opt/appnexa-payment-server
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+Environment=PORT=8787
+
+# hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/appnexa-payment-server/logs /opt/appnexa-payment-server/storage /opt/appnexa-payment-server/backups
+PrivateTmp=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+MemoryDenyWriteExecute=true
+
+# secrets come from the environment file (chmod 600!)
+EnvironmentFile=/opt/appnexa-payment-server/.env
+
+[Install]
+WantedBy=multi-user.target
