@@ -1,0 +1,22 @@
+{
+  "$comment": "AppNexa Payment Server — EdgeOne Pages configuration. The payment server itself is a Node.js service and needs a Node host (VPS / Docker / container platform). Use this file ONLY when you host the static control-panel UI (public/) on EdgeOne Pages in front of the Node server — requests under /api/* must be proxied to the Node origin (see docs/DEPLOYMENT.md § EdgeOne).",
+  "version": "1.0.0",
+  "routes": [
+    {
+      "src": "/api/v1/payment/health",
+      "dest": "https://YOUR-PAYMENT-SERVER-ORIGIN/api/v1/payment/health"
+    }
+  ],
+  "headers": {
+    "/*": {
+      "X-Robots-Tag": "noindex, nofollow",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer"
+    }
+  },
+  "spa": true,
+  "rewrites": [
+    { "source": "/*", "destination": "/index.html" }
+  ]
+}
