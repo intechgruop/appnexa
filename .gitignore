@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+**/frontend-source/dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+keys/
+secrets/
+*.key
+*.pem
+!main-server/docs/**/*.pem.example
+
+# Databases & runtime data
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+data/
+logs/
+*.log
+backups/
+main-server/storage/evidence/*
+main-server/storage/invoices/*
+!main-server/storage/evidence/.gitkeep
+!main-server/storage/invoices/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
